@@ -36,6 +36,8 @@ selftest.py    built-in tests for --self-test
 
 ## Run
 
+If the launcher is not executable after a clone or unpack, run `chmod +x ionomon` first, or start it with `python3 ionomon`.
+
 ```
 ./ionomon --sim                          # live story: quiet, meteors, sferics, lightning approach, daytime SID
 ./ionomon --sim-state quiet|lightning|sid|both
