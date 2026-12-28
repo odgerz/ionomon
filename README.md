@@ -137,6 +137,15 @@ make test     # same as ./ionomon --self-test
 make dist     # ../ionomon-src.tar.gz
 ```
 
+## Original C version (`rfmon/`)
+
+The [`rfmon/`](rfmon/) folder holds the original C11 version of ionomon, kept as a legacy reference. The Python ionomon in the repo root is the maintained version. To build the C version:
+
+```
+cd rfmon && make
+./rfmon --self-test
+```
+
 ## License
 
 MIT License. Copyright (c) 2026 Kody Odgers (odgerz). See [LICENSE](LICENSE).
